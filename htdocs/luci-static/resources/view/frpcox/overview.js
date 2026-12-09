@@ -304,7 +304,6 @@ return view.extend({
 
 		const m = new form.Map('frpc', _('FRPCox'),
 			_('Monitor FRPCox runtime status and manage proxy or visitor rules.'));
-		this.readonly = !L.hasViewPermission();
 		frpcox.guardUciDeleteNotFound(m.data, 'frpc');
 
 		/* ── Section 1: Status Overview Panel ── */
@@ -371,8 +370,7 @@ return view.extend({
 
 		frpcox.addOpts(s, 'http', frpcox.tcpmuxConf, {
 			optional: true,
-			modalonly: true,
-			depends: { type: 'tcpmux' }
+			modalonly: true
 		});
 
 		frpcox.addOpts(s, 'plugin', frpcox.pluginConf, {
@@ -409,11 +407,11 @@ return view.extend({
 				const summary = frpcox.readFrpcoxSummary();
 				const h3 = sectionEl.querySelector(':scope > h3');
 
-				if (h3 && !h3.querySelector('#frpcox_rules_count'))
-					h3.appendChild(E('span', { 'id': 'frpcox_rules_count', 'class': 'frpcox-count-pill' }, String(summary.total)));
-				else if (h3) {
+				if (h3) {
 					const existingPill = h3.querySelector('#frpcox_rules_count');
-					if (existingPill)
+					if (!existingPill)
+						h3.appendChild(E('span', { 'id': 'frpcox_rules_count', 'class': 'frpcox-count-pill' }, String(summary.total)));
+					else
 						existingPill.textContent = String(summary.total);
 				}
 

@@ -135,11 +135,11 @@
 
 const FRPCOX_CSS = `
 /* ── Top-Level Segmented Navigation Bar (#maincontent ul.tabs) ── */
-#tabmenu > ul.tabs:has(> li:only-child) {
+#maincontent:has(.frpcox-view) #tabmenu > ul.tabs:has(> li:only-child) {
 	display: none;
 }
 
-#maincontent ul.tabs {
+#maincontent:has(.frpcox-view) ul.tabs {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 4px;
@@ -154,7 +154,7 @@ const FRPCOX_CSS = `
 	background-size: auto !important;
 }
 
-#maincontent ul.tabs > li {
+#maincontent:has(.frpcox-view) ul.tabs > li {
 	height: auto !important;
 	max-width: none !important;
 	margin: 0 !important;
@@ -166,7 +166,7 @@ const FRPCOX_CSS = `
 	transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-#maincontent ul.tabs > li > a {
+#maincontent:has(.frpcox-view) ul.tabs > li > a {
 	display: block;
 	padding: 6px 14px;
 	line-height: 1.4;
@@ -179,13 +179,13 @@ const FRPCOX_CSS = `
 	text-decoration: none;
 }
 
-#maincontent ul.tabs > li:not(.active):hover {
+#maincontent:has(.frpcox-view) ul.tabs > li:not(.active):hover {
 	background: var(--background-color-high);
 	background-image: none !important;
 	color: var(--primary-color-high);
 }
 
-#maincontent ul.tabs > li.active {
+#maincontent:has(.frpcox-view) ul.tabs > li.active {
 	background: var(--background-color-high);
 	background-image: none !important;
 	border-color: var(--border-color-low);
@@ -194,12 +194,12 @@ const FRPCOX_CSS = `
 	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
 }
 
-#maincontent ul.tabs > li.active > a {
+#maincontent:has(.frpcox-view) ul.tabs > li.active > a {
 	color: inherit !important;
 	font-weight: 600;
 }
 
-:root[data-darkmode="true"] #maincontent ul.tabs > li.active {
+:root[data-darkmode="true"] #maincontent:has(.frpcox-view) ul.tabs > li.active {
 	color: var(--primary-color-high);
 }
 
@@ -335,12 +335,6 @@ const FRPCOX_CSS = `
 	border-color: color-mix(in srgb, var(--warn-color-high) 28%, var(--border-color-low));
 }
 
-.frpcox-card-err {
-	background: var(--background-color-high);
-	background: color-mix(in srgb, var(--error-color-high) 5.5%, var(--background-color-high));
-	border-color: color-mix(in srgb, var(--error-color-high) 26%, var(--border-color-low));
-}
-
 .frpcox-card-muted {
 	background: var(--background-color-high);
 	background: color-mix(in srgb, var(--background-color-low) 35%, var(--background-color-high));
@@ -418,7 +412,6 @@ const FRPCOX_CSS = `
 
 .frpcox-dot-ok {
 	color: var(--success-color-low);
-	background: rgba(var(--success-color-high-rgb), 0.12);
 	background: color-mix(in srgb, var(--success-color-high) 12%, transparent);
 }
 
@@ -435,7 +428,6 @@ const FRPCOX_CSS = `
 
 .frpcox-dot-err {
 	color: var(--error-color-low);
-	background: rgba(var(--error-color-high-rgb), 0.12);
 	background: color-mix(in srgb, var(--error-color-high) 12%, transparent);
 }
 
@@ -477,14 +469,12 @@ const FRPCOX_CSS = `
 
 .frpcox-note.frpcox-note-ok {
 	color: var(--success-color-low);
-	background: rgba(var(--success-color-high-rgb), 0.1);
 	background: color-mix(in srgb, var(--success-color-high) 10%, transparent);
 	border-color: color-mix(in srgb, var(--success-color-high) 30%, var(--border-color-low));
 }
 
 .frpcox-note.frpcox-note-err {
 	color: var(--error-color-low);
-	background: rgba(var(--error-color-high-rgb), 0.1);
 	background: color-mix(in srgb, var(--error-color-high) 10%, transparent);
 	border-color: color-mix(in srgb, var(--error-color-high) 34%, var(--border-color-low));
 }
@@ -1115,7 +1105,7 @@ const FRPCOX_CSS = `
 }
 
 @media screen and (max-width: 768px), screen and (max-device-width: 600px) {
-	#maincontent ul.tabs > li {
+	#maincontent:has(.frpcox-view) ul.tabs > li {
 		flex: 1 1 auto;
 		text-align: center;
 	}
@@ -1343,23 +1333,6 @@ function removeIfPresent(section_id) {
 	const this_sid = this.ucisection || section_id;
 	const this_opt = this.ucioption || this.option;
 
-	for (let i = 0; i < this.section.children.length; i++) {
-		const sibling = this.section.children[i];
-		const sibling_opt = sibling.ucioption || sibling.option;
-
-		if (sibling === this || sibling_opt == null)
-			continue;
-
-		const sibling_cfg = sibling.uciconfig || sibling.section.uciconfig || sibling.map.config;
-		const sibling_sid = sibling.ucisection || section_id;
-
-		if (this_cfg != sibling_cfg || this_sid != sibling_sid || this_opt != sibling_opt)
-			continue;
-
-		if (typeof sibling.isActive === 'function' && sibling.isActive(section_id))
-			return Promise.resolve();
-	}
-
 	if (this.map.data.get(this_cfg, this_sid, this_opt) == null)
 		return Promise.resolve();
 
@@ -1455,7 +1428,7 @@ function validateVisitorBindPort(section_id, value) {
 	return true;
 }
 
-function validateEnv(value) {
+function validateEnv(section_id, value) {
 	if (!value)
 		return true;
 
@@ -1465,7 +1438,7 @@ function validateEnv(value) {
 	return true;
 }
 
-function validateHttpPath(value) {
+function validateHttpPath(section_id, value) {
 	if (!value)
 		return true;
 
@@ -1475,7 +1448,7 @@ function validateHttpPath(value) {
 	return true;
 }
 
-function validateKeyValue(value) {
+function validateKeyValue(section_id, value) {
 	if (!value)
 		return true;
 
@@ -1485,7 +1458,7 @@ function validateKeyValue(value) {
 	return true;
 }
 
-function validateHttpHeader(value) {
+function validateHttpHeader(section_id, value) {
 	if (!value)
 		return true;
 
@@ -1656,9 +1629,7 @@ const startupConf = [
 	),
 	{
 		placeholder: 'ENV_NAME=value',
-		validate: function (section_id, value) {
-			return validateEnv(value);
-		}
+		validate: validateEnv
 	}],
 
 	[form.DynamicList, 'conf_inc', _('Additional configs'),
@@ -1813,9 +1784,7 @@ const commonAuthConf = [
 			token_source_type: 'exec'
 		},
 		placeholder: 'TOKEN_SERVICE=production',
-		validate: function (section_id, value) {
-			return validateEnv(value);
-		}
+		validate: validateEnv
 	}],
 
 	[form.Value, 'oidc_client_id', _('OIDC client ID'),
@@ -1843,9 +1812,7 @@ const commonAuthConf = [
 	{
 		depends: { authentication_method: 'oidc' },
 		placeholder: 'audience=https://dev.auth.com/api/v2/',
-		validate: function (section_id, value) {
-			return validateKeyValue(value);
-		}
+		validate: validateKeyValue
 	}],
 
 	[form.Value, 'oidc_trusted_ca_file', _('OIDC trusted CA file'),
@@ -2038,9 +2005,7 @@ const commonAdvancedConf = [
 	_('Experimental feature gates. Use key=value, for example VirtualNet=true.'),
 	{
 		placeholder: 'VirtualNet=true',
-		validate: function (section_id, value) {
-			return validateKeyValue(value);
-		}
+		validate: validateKeyValue
 	}],
 
 	[form.Value, 'virtual_net_address', _('VirtualNet address'),
@@ -2055,9 +2020,7 @@ const commonAdvancedConf = [
 	_('Additional client metadata. Use key=value.'),
 	{
 		placeholder: 'var1=abc',
-		validate: function (section_id, value) {
-			return validateKeyValue(value);
-		}
+		validate: validateKeyValue
 	}]
 ];
 
@@ -2216,9 +2179,7 @@ const httpProxyConf = [
 	_('Only valid for HTTP proxy.'),
 	{
 		placeholder: '/',
-		validate: function (section_id, value) {
-			return validateHttpPath(value);
-		}
+		validate: validateHttpPath
 	}],
 
 	[form.Value, 'host_header_rewrite', _('Host header rewrite'),
@@ -2228,18 +2189,14 @@ const httpProxyConf = [
 	_('Set request headers. Use Header=Value.'),
 	{
 		placeholder: 'x-from-where=frpcox',
-		validate: function (section_id, value) {
-			return validateHttpHeader(value);
-		}
+		validate: validateHttpHeader
 	}],
 
 	[form.DynamicList, 'response_headers', _('Response headers'),
 	_('Set response headers. Use Header=Value.'),
 	{
 		placeholder: 'foo=bar',
-		validate: function (section_id, value) {
-			return validateHttpHeader(value);
-		}
+		validate: validateHttpHeader
 	}]
 ];
 
@@ -2316,7 +2273,7 @@ const healthCheckConf = [
 			)
 				return _('Health check path is required when health check type is http.');
 
-			return validateHttpPath(value);
+			return validateHttpPath(section_id, value);
 		}
 	}],
 
@@ -2325,9 +2282,7 @@ const healthCheckConf = [
 	{
 		depends: { health_check_type: 'http' },
 		placeholder: 'x-from-where=frpcox',
-		validate: function (section_id, value) {
-			return validateHttpHeader(value);
-		}
+		validate: validateHttpHeader
 	}]
 ];
 
@@ -2562,9 +2517,7 @@ const pluginConf = [
 			{ plugin: 'http2http' }
 		],
 		placeholder: 'x-from-where=frpcox',
-		validate: function (section_id, value) {
-			return validateHttpHeader(value);
-		}
+		validate: validateHttpHeader
 	}],
 
 	[form.Value, 'plugin_destination_ip', _('VirtualNet destination IP'),
@@ -2585,9 +2538,7 @@ const metadataConf = [
 	{
 		depends: proxyOnlyDepends,
 		placeholder: 'var1=abc',
-		validate: function (section_id, value) {
-			return validateKeyValue(value);
-		}
+		validate: validateKeyValue
 	}],
 
 	[form.DynamicList, 'annotations', _('Annotations'),
@@ -2595,9 +2546,7 @@ const metadataConf = [
 	{
 		depends: proxyOnlyDepends,
 		placeholder: 'key1=value1',
-		validate: function (section_id, value) {
-			return validateKeyValue(value);
-		}
+		validate: validateKeyValue
 	}]
 ];
 

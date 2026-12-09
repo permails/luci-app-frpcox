@@ -55,7 +55,7 @@ return view.extend({
 		const settingsUrl = L.url('admin/services/frpcox/settings');
 		const overviewUrl = L.url('admin/services/frpcox/overview');
 
-		const root = E('div', { 'id': 'cbi-frpc', 'class': 'cbi-map frpcox-view frpcox-view-split' }, [
+		const root = E('div', { 'class': 'cbi-map frpcox-view frpcox-view-split' }, [
 			E('h2', {}, [
 				_('Configuration Guide'),
 				E('span', {
