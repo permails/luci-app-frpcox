@@ -1,0 +1,19 @@
+# Build and package artifacts
+*.lmo
+*.ipk
+*.apk
+*.tar.gz
+
+# Editor and OS metadata
+.DS_Store
+.DS_Store?
+._*
+*.swp
+*.bak
+*~
+.idea/
+.vscode/
+
+# Local design and architecture reference notes
+luci-frontend-design-spec.md
+openwrt-25-luci-architecture.md

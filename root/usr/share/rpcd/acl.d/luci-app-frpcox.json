@@ -1,0 +1,21 @@
+{
+	"luci-app-frpcox": {
+		"description": "Grant access to LuCI app frpcox",
+		"read": {
+			"file": {
+				"/etc/group": [ "read" ],
+				"/etc/passwd": [ "read" ]
+			},
+			"ubus": {
+				"service": [ "list" ]
+			},
+			"uci": [ "frpc" ]
+		},
+		"write": {
+			"ubus": {
+				"rc": [ "init" ]
+			},
+			"uci": [ "frpc" ]
+		}
+	}
+}
