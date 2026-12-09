@@ -302,7 +302,7 @@ return view.extend({
 		const initialStatus = (loadData && loadData[1]) || { running: false, pid: null };
 		this.lastStatus = initialStatus;
 
-		const m = new form.Map('frpc', _('FRPCox'),
+		const m = new form.Map('frpc', _('FRPCox Client'),
 			_('Monitor FRPCox runtime status and manage proxy or visitor rules.'));
 		frpcox.guardUciDeleteNotFound(m.data, 'frpc');
 

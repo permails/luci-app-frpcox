@@ -3,18 +3,14 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-08-31 06:44+0000\n"
-"Project-Id-Version: luci-app-frpcox 1.26.12
-"
-"Last-Translator: 為什麼不加空格 <c++23@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
-"projects/openwrt/luciapplicationsfrpc/zh_Hant/>\n"
+"Project-Id-Version: luci-app-frpcox 1.26.12\n"
 "Language: zh_Hant\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"PO-Revision-Date: 2026-08-31 06:44+0000\n"
+"Last-Translator: 為什麼不加空格 <c++23@users.noreply.hosted.weblate.org>\n"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:177
 msgid "%d / %d enabled"
@@ -32,7 +28,7 @@ msgstr "已啟用"
 msgid "Add Proxy or Visitor Rules"
 msgstr "新增代理或訪問端規則"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:330
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:329
 msgid "Add new proxy or visitor..."
 msgstr "新增新的代理或訪問者..."
 
@@ -40,35 +36,35 @@ msgstr "新增新的代理或訪問者..."
 msgid "Add proxy or visitor rules below"
 msgstr "在下方新增代理或訪問端規則"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1842
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1811
 msgid "Additional OIDC token endpoint params. Use key=value."
 msgstr "附加 OIDC 權杖端點參數。使用 key=value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1732
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1703
 msgid "Additional auth scopes"
 msgstr "額外認證範圍"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2055
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2020
 msgid "Additional client metadata. Use key=value."
 msgstr "附加用戶端元資料。使用 key=value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1708
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1679
 msgid "Additional config files included by FRPCox."
-msgstr "FRPCox 包含的附加設定檔案。"
+msgstr "由快速反向代理用戶端載入的附加設定檔案。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1664
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1635
 msgid "Additional configs"
 msgstr "額外設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2584
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2537
 msgid "Additional proxy metadata. Use key=value."
 msgstr "附加代理元資料。使用 key=value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1733
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1704
 msgid "Additional scopes to include authentication information."
 msgstr "包含驗證資訊的附加作用域。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1677
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1648
 msgid "Address of the remote server."
 msgstr "遠端伺服器位址。"
 
@@ -76,15 +72,15 @@ msgstr "遠端伺服器位址。"
 msgid "Advanced"
 msgstr "高階"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2343
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2298
 msgid "Allow users"
 msgstr "允許使用者"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2593
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2544
 msgid "Annotations"
 msgstr "註解"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2594
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2545
 msgid "Annotations displayed on the server dashboard. Use key=value."
 msgstr "顯示在伺服器端儀表板上的註解。使用 key=value。"
 
@@ -92,7 +88,7 @@ msgstr "顯示在伺服器端儀表板上的註解。使用 key=value。"
 msgid "Apply"
 msgstr "套用"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1939
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1906
 msgid "Assets dir"
 msgstr "資產目錄"
 
@@ -100,7 +96,7 @@ msgstr "資產目錄"
 msgid "Authentication"
 msgstr "認證"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1713
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1684
 msgid "Authentication method"
 msgstr "認證方式"
 
@@ -108,19 +104,19 @@ msgstr "認證方式"
 msgid "Authentication method / Token"
 msgstr "驗證方式 / 權杖"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1714
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1685
 msgid "Authentication method."
 msgstr "驗證方式。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2448
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2403
 msgid "Authentication password for the SOCKS5 plugin."
 msgstr "SOCKS5 外掛程式的驗證密碼。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2444
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2399
 msgid "Authentication username for the SOCKS5 plugin."
 msgstr "SOCKS5 外掛程式的驗證使用者名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2178
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2141
 msgid "Auto"
 msgstr "自動"
 
@@ -132,35 +128,35 @@ msgstr "崩潰自動重啟：%s"
 msgid "Backend tip: when a Plugin (such as https2http, socks5, or static_file) is selected on a rule, local_ip and local_port are ignored by the init service. Fill the local target inside the Plugin tab instead."
 msgstr "後端機制提示：當某條規則啟用了外掛程式（如 https2http、socks5、static_file）時，啟動服務會忽略「一般設定」中的本機 IP 與本機連接埠，請在「外掛程式」頁籤中填寫外掛程式本機位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2184
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2147
 msgid "Bandwidth limit"
 msgstr "頻寬限制"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2188
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2151
 msgid "Bandwidth limit mode"
 msgstr "頻寬限制模式"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2185
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2148
 msgid "Bandwidth limit, for example 1MB."
 msgstr "頻寬限制，例如 1MB。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2440
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2395
 msgid "Basic auth password for the plugin."
 msgstr "外掛程式的基本驗證密碼。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2436
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2391
 msgid "Basic auth username for the plugin."
 msgstr "外掛程式的基本驗證使用者名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2365
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2320
 msgid "Bind address"
 msgstr "繫結位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2369
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2324
 msgid "Bind port"
 msgstr "繫結連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2377
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2332
 msgid "Bind port is required for visitors."
 msgstr "訪問者必須填寫繫結連接埠。"
 
@@ -176,19 +172,19 @@ msgstr "對代理或訪問端規則的修改將在點擊「儲存並套用」後
 msgid "Clicking Save & Apply converts UCI configuration into runtime TOML configuration (mode 0600) and reloads the procd service automatically."
 msgstr "點擊「儲存並套用」後，系統會自動將 UCI 設定轉換為執行時 TOML 設定（0600 權限）並自動重載 procd 守護程序。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1673
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1644
 msgid "Client ID"
 msgstr "用戶端 ID"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2054
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2019
 msgid "Client metadata"
 msgstr "用戶端元資料"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1799
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1770
 msgid "Command arguments passed to token source exec."
 msgstr "傳遞給權杖來源執行命令的參數。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1776
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1747
 msgid "Command used to obtain the token. The init script adds --allow-unsafe=TokenSourceExec when this source type is used."
 msgstr "用於取得權杖的命令。使用此來源類型時，init 指令碼會新增 --allow-unsafe=TokenSourceExec。"
 
@@ -196,20 +192,20 @@ msgstr "用於取得權杖的命令。使用此來源類型時，init 指令碼�
 msgid "Common Settings"
 msgstr "通用設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2336
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2291
 msgid "Compatibility field for UCI. Server sections are emitted as proxy entries; visitor sections are emitted as visitor entries."
 msgstr "UCI 相容欄位。伺服端段會產生為代理項目；訪問者段會產生為訪問者項目。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2197
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2160
 msgid "Compress proxy traffic."
 msgstr "壓縮代理流量。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2196
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2159
 msgid "Compression"
 msgstr "壓縮"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:60
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:31
 msgid "Configuration Guide"
 msgstr "設定指南"
 
@@ -223,7 +219,7 @@ msgstr "設定遠端伺服器與驗證"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:174
 msgid "Configure in FRPCox Settings →"
-msgstr "前往「FRPCox 設定」設定 →"
+msgstr "前往「用戶端設定」設定 →"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/settings.js:29
 msgid "Configure remote server connection, authentication, transport, TLS/QUIC, Web server, logging, and startup options."
@@ -233,7 +229,7 @@ msgstr "設定遠端伺服器連線、驗證方式、傳輸參數、TLS/QUIC、W
 msgid "Configured"
 msgstr "已設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1981
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1948
 msgid "Connect server local IP"
 msgstr "連線伺服器本地 IP"
 
@@ -241,31 +237,31 @@ msgstr "連線伺服器本地 IP"
 msgid "Connection"
 msgstr "連線"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1961
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1928
 msgid "Connection pool count"
 msgstr "連線池數量"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1962
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1929
 msgid "Connections established in advance."
 msgstr "預先建立的連線數。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1852
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1819
 msgid "Custom CA certificate file for OIDC endpoint."
 msgstr "OIDC 端點的自訂 CA 憑證檔案。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1696
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1667
 msgid "Custom DNS server used by FRPCox."
-msgstr "FRPCox 使用的自訂 DNS 伺服器。"
+msgstr "快速反向代理用戶端使用的自訂 DNS 伺服器。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2207
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2170
 msgid "Custom domain names bound to this proxy."
 msgstr "繫結至此代理的自訂網域名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2206
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2169
 msgid "Custom domains"
 msgstr "自訂網域"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1695
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1666
 msgid "DNS server"
 msgstr "DNS 伺服器"
 
@@ -277,42 +273,42 @@ msgstr "守護程序狀態"
 msgid "Daemon is not running"
 msgstr "守護程序未執行"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1953
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1920
 msgid "Dial server keepalive"
 msgstr "撥號伺服器保活"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1949
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1916
 msgid "Dial server timeout"
 msgstr "撥號伺服器逾時"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2407
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2362
 msgid "Disable NAT assisted addresses"
 msgstr "停用 NAT 輔助位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2019
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1986
 msgid "Disable custom TLS first byte"
 msgstr "停用自訂 TLS 首位元組"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2408
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2363
 msgid "Disable local interface assisted addresses for XTCP NAT traversal."
 msgstr "停用用於 XTCP NAT 穿透的本地介面輔助位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1877
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1844
 msgid "Disable log color"
 msgstr "停用紀錄顏色"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1878
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1845
 msgid "Disable log colors when log output is console."
 msgstr "當日誌輸出到主控台時停用日誌顏色。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1740
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2202
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2290
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2417
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1711
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2165
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2247
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2372
 msgid "Disabled"
 msgstr "已停用"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2392
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2347
 msgid "Effective when XTCP keep tunnel open is enabled."
 msgstr "啟用 XTCP 保持隧道開啟時生效。"
 
@@ -320,63 +316,63 @@ msgstr "啟用 XTCP 保持隧道開啟時生效。"
 msgid "Empty"
 msgstr "空"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1944
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1911
 msgid "Enable Go pprof handlers in web server."
 msgstr "在 Web 伺服器中啟用 Go pprof 處理器。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2547
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2502
 msgid "Enable HTTP/2 for HTTPS bridge plugins."
 msgstr "為 HTTPS 橋接外掛啟用 HTTP/2。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1900
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1867
 msgid "Enable HTTPS for the FRPCox web server. Controls whether HTTPS certificate and key options take effect."
-msgstr "為 FRPCox Web 伺服器啟用 HTTPS，控制 HTTPS 憑證和私鑰設定是否生效。"
+msgstr "為用戶端 Web 伺服器啟用 HTTPS，控制 HTTPS 憑證和私鑰設定是否生效。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1966
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1933
 msgid "Enable TCP stream multiplexing."
 msgstr "啟用 TCP 流多路複用。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2000
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1967
 msgid "Enable TLS when communicating with the remote server (enabled by default)."
 msgstr "與遠端伺服器通訊時啟用 TLS（預設開啟）。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2142
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2105
 msgid "Enable or disable this proxy."
 msgstr "啟用或停用此代理。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1943
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1910
 msgid "Enable pprof"
 msgstr "啟用 pprof"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1899
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1866
 msgid "Enable web HTTPS"
 msgstr "啟用 Web HTTPS"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2141
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2104
 msgid "Enabled"
 msgstr "已啟用"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2020
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1987
 msgid "Enabled by default in modern protocol versions."
 msgstr "現代協定版本中預設啟用。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2193
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2156
 msgid "Encrypt proxy traffic."
 msgstr "加密代理流量。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2192
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2155
 msgid "Encryption"
 msgstr "加密"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1653
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1626
 msgid "Environment variable"
 msgstr "環境變數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1463
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1436
 msgid "Environment variable must use KEY=value format."
 msgstr "環境變數必須使用 KEY=value 格式。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1809
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1780
 msgid "Environment variables passed to token source exec. Use KEY=value."
 msgstr "傳遞給權杖來源執行命令的環境變數。使用 KEY=value。"
 
@@ -388,92 +384,95 @@ msgstr "範例 1：公網 TCP 連接埠對應"
 msgid "Example 2: Private STCP Access"
 msgstr "範例 2：STCP 點對點隱私訪問"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1692
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1663
 msgid "Exit FRPCox when the first login fails."
-msgstr "首次登入失敗時退出 FRPCox。"
+msgstr "首次登入失敗時退出快速反向代理用戶端。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1691
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1662
 msgid "Exit when login fails"
 msgstr "登入失敗時退出"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2038
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2005
 msgid "Experimental feature gates. Use key=value, for example VirtualNet=true."
 msgstr "實驗性功能開關。使用 key=value，例如 VirtualNet=true。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1665
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1636
 msgid "Extra root-level configuration fragments included before generated proxy and visitor sections. Use config includes or per-proxy raw settings for proxy/visitor tables."
 msgstr "在產生的代理和訪問端區段之前包含額外的根層級設定片段。代理/訪問端表請使用設定包含或單條規則的原始設定。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:305
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:4
 msgid "FRPCox"
-msgstr "FRPCox"
+msgstr "快速反向代理"
+
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:305
+msgid "FRPCox Client"
+msgstr "快速反向代理用戶端"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:85
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/settings.js:28
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:23
 msgid "FRPCox Settings"
-msgstr "FRPCox 設定"
+msgstr "用戶端設定"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:137
 msgid "FRPCox Settings → Authentication"
-msgstr "FRPCox 設定 → 驗證設定"
+msgstr "用戶端設定 → 認證"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:132
 msgid "FRPCox Settings → Common Settings"
-msgstr "FRPCox 設定 → 一般設定"
+msgstr "用戶端設定 → 通用設定"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:270
 msgid "FRPCox did not stop cleanly. Check system logs for details."
-msgstr "FRPCox 未能完全停止，請檢查系統日誌以瞭解詳情。"
+msgstr "快速反向代理用戶端未能完全停止，請檢查系統日誌以瞭解詳情。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:271
 msgid "FRPCox failed to stay running. Verify server settings and logs."
-msgstr "FRPCox 啟動後未能保持執行，請檢查伺服器設定和日誌。"
+msgstr "快速反向代理用戶端啟動後未能保持執行，請檢查伺服器設定和日誌。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:56
 msgid "FRPCox is currently stopped. Click Start Service above or click Save & Apply after changing settings."
-msgstr "FRPCox 目前已停止。可點擊上方「啟動服務」，或在修改設定後點擊「儲存並套用」。"
+msgstr "快速反向代理用戶端目前已停止。可點擊上方「啟動服務」，或在修改設定後點擊「儲存並套用」。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:283
 msgid "FRPCox restarted successfully."
-msgstr "FRPCox 已重新啟動。"
+msgstr "快速反向代理用戶端已重新啟動。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:280
 msgid "FRPCox started successfully."
-msgstr "FRPCox 已成功啟動。"
+msgstr "快速反向代理用戶端已成功啟動。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:282
 msgid "FRPCox stopped."
-msgstr "FRPCox 已停止。"
+msgstr "快速反向代理用戶端已停止。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2404
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2359
 msgid "Fallback timeout in milliseconds for XTCP."
 msgstr "XTCP 回退逾時時間，單位為毫秒。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2403
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2358
 msgid "Fallback timeout ms"
 msgstr "回退逾時毫秒數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2399
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2354
 msgid "Fallback to"
 msgstr "回退到"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2400
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2355
 msgid "Fallback visitor name for XTCP."
 msgstr "XTCP 回退訪問者名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2037
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2004
 msgid "Feature gates"
 msgstr "功能開關"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2571
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2524
 msgid "For virtual_net visitor plugin."
 msgstr "用於 virtual_net 訪問者外掛。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:191
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:201
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:336
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:335
 msgid "General Settings"
 msgstr "一般設定"
 
@@ -493,105 +492,105 @@ msgstr "適用情境：不在中繼伺服器開放任何業務連接埠，安全
 msgid "Goal: Expose router SSH (127.0.0.1:22) or a LAN service (e.g. NAS 192.168.1.10:8080) through public port 6000 on your remote tunnel server."
 msgstr "適用情境：將路由器本機 SSH（127.0.0.1:22）或區域網路服務（如 NAS 192.168.1.10:8080）透過遠端通道伺服器的公網 6000 連接埠對外暴露。"
 
-#: applications/luci-app-frpcox/root/usr/share/rpcd/acl.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/rpcd/acl.d/luci-app-frpcox.json:3
 msgid "Grant access to LuCI app frpcox"
-msgstr "授予存取 LuCI 應用程式 FRPCox 的權限"
+msgstr "授予存取快速反向代理 LuCI 應用程式的權限"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:338
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:337
 msgid "HTTP / Domain"
 msgstr "HTTP / 域名"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1493
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1466
 msgid "HTTP header must use Header=Value format."
 msgstr "HTTP 標頭必須使用 Header=Value 格式。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2324
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2281
 msgid "HTTP health check headers. Use Header=Value."
 msgstr "HTTP 健康檢查請求標頭。使用 Header=Value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2305
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2262
 msgid "HTTP health check path."
 msgstr "HTTP 健康檢查路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2251
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2208
 msgid "HTTP or TCPMUX basic auth password."
 msgstr "HTTP 或 TCPMUX 基本驗證密碼。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2248
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2205
 msgid "HTTP or TCPMUX basic auth username."
 msgstr "HTTP 或 TCPMUX 基本驗證使用者名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2250
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2439
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2207
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2394
 msgid "HTTP password"
 msgstr "HTTP 密碼"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1473
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1446
 msgid "HTTP path must start with /."
 msgstr "HTTP 路徑必須以 / 開頭。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2247
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2435
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2204
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2390
 msgid "HTTP user"
 msgstr "HTTP 使用者"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:341
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:340
 msgid "Health Check"
 msgstr "健康檢查"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2323
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2280
 msgid "Health check headers"
 msgstr "健康檢查請求標頭"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2300
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2257
 msgid "Health check interval"
 msgstr "健康檢查間隔"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2301
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2258
 msgid "Health check interval in seconds."
 msgstr "健康檢查間隔，單位為秒。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2296
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2253
 msgid "Health check max failed"
 msgstr "健康檢查最大失敗次數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2304
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2261
 msgid "Health check path"
 msgstr "健康檢查路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2317
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2274
 msgid "Health check path is required when health check type is http."
 msgstr "健康檢查類型為 http 時必須填寫健康檢查路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2292
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2249
 msgid "Health check timeout"
 msgstr "健康檢查逾時"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2293
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2250
 msgid "Health check timeout in seconds."
 msgstr "健康檢查逾時時間，單位為秒。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2288
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2245
 msgid "Health check type"
 msgstr "健康檢查類型"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2289
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2246
 msgid "Health check type."
 msgstr "健康檢查類型。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1989
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1956
 msgid "Heartbeat interval"
 msgstr "心跳間隔"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1990
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1957
 msgid "Heartbeat interval in seconds."
 msgstr "心跳間隔，單位為秒。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1993
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1960
 msgid "Heartbeat timeout"
 msgstr "心跳逾時"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1994
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1961
 msgid "Heartbeat timeout in seconds."
 msgstr "心跳逾時時間，單位為秒。"
 
@@ -600,55 +599,55 @@ msgstr "心跳逾時時間，單位為秒。"
 msgid "Home Router (Proxy / Server)"
 msgstr "家中路由器（被訪問端 / Server）"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2224
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2185
 msgid "Host header rewrite"
 msgstr "主機標頭重寫"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1707
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1678
 msgid "Include config files"
 msgstr "包含設定檔案"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1978
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1945
 msgid "Internal wire protocol. v2 requires server support and must be enabled explicitly."
 msgstr "內部線路協定。v2 需要伺服器端支援，並且必須明確啟用。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2388
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2343
 msgid "Keep XTCP tunnel open."
 msgstr "保持 XTCP 隧道開啟。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2387
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2342
 msgid "Keep tunnel open"
 msgstr "保持隧道開啟"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1970
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1937
 msgid "Keepalive interval for TCP mux."
 msgstr "TCP 多路複用保活間隔。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:342
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:341
 msgid "Load Balancer"
 msgstr "負載均衡"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2267
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2224
 msgid "Load balancer group"
 msgstr "負載均衡組"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2280
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2237
 msgid "Load balancer group is required when group key is set."
 msgstr "設定負載平衡群組金鑰時必須填寫負載平衡群組。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2271
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2228
 msgid "Load balancer group key"
 msgstr "負載均衡組金鑰"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2268
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2225
 msgid "Load balancer group name shared by backend proxies."
 msgstr "多個後端代理共用的負載平衡群組名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1737
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1708
 msgid "Load token from an external source. File reads the token from a local file; exec runs a command and requires unsafe exec permission. Mutually exclusive with auth.token."
 msgstr "從外部來源載入權杖。file 從本機檔案讀取權杖；exec 執行命令並需要 unsafe 執行權限。與 auth.token 互斥。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2145
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2108
 msgid "Local IP"
 msgstr "本地 IP"
 
@@ -656,7 +655,7 @@ msgstr "本地 IP"
 msgid "Local IP / Local port / Remote port"
 msgstr "本機 IP / 本機連接埠 / 遠端連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1982
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1949
 msgid "Local IP bound when connecting to the remote server. Only valid for tcp, websocket or wss."
 msgstr "連線遠端伺服器時繫結的本機 IP。僅對 tcp、websocket 或 wss 有效。"
 
@@ -664,31 +663,31 @@ msgstr "連線遠端伺服器時繫結的本機 IP。僅對 tcp、websocket 或 
 msgid "Local IP: %s, Local port: %s, Remote port: %s."
 msgstr "本機 IP：%s，本機連接埠：%s，遠端連接埠：%s。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2471
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2426
 msgid "Local backend address used by bridge plugins. For https2http, https2https and tls2raw, this is the local service address reached after FRPCox terminates external TLS; for http2https/http2http, it is the local upstream address."
-msgstr "橋接外掛程式使用的本機後端位址。對於 https2http、https2https 和 tls2raw，這是 FRPCox 終止外部 TLS 後存取的本機服務位址；對於 http2https/http2http，這是本機上游位址。"
+msgstr "橋接外掛程式使用的本機後端位址。對於 https2http、https2https 和 tls2raw，這是用戶端終止外部 TLS 後存取的本機服務位址；對於 http2https/http2http，這是本機上游位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2366
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2321
 msgid "Local bind address for visitor."
 msgstr "訪問者本地繫結位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2370
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2325
 msgid "Local bind port for visitor. Use a negative value to avoid binding."
 msgstr "訪問者本地繫結連接埠。使用負值可避免繫結。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2463
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2418
 msgid "Local directory exposed by the static_file plugin."
 msgstr "static_file 外掛程式對外提供服務的本機目錄。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2155
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2118
 msgid "Local port"
 msgstr "本地連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2146
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2109
 msgid "Local service IP or host."
 msgstr "本地服務 IP 或主機名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2156
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2119
 msgid "Local service port."
 msgstr "本地服務連接埠。"
 
@@ -696,7 +695,7 @@ msgstr "本地服務連接埠。"
 msgid "Location"
 msgstr "設定位置"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2215
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2178
 msgid "Locations"
 msgstr "地點"
 
@@ -704,55 +703,55 @@ msgstr "地點"
 msgid "Log Settings"
 msgstr "日誌設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1869
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1836
 msgid "Log level"
 msgstr "紀錄等級"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1873
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1840
 msgid "Log max days"
 msgstr "紀錄最大天數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1865
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1832
 msgid "Log output"
 msgstr "日誌輸出"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1866
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1833
 msgid "Log output path or console."
 msgstr "日誌輸出路徑或 console。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1628
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1601
 msgid "Log stderr"
 msgstr "紀錄 stderr"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1617
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1590
 msgid "Log stdout"
 msgstr "紀錄 stdout"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1870
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1837
 msgid "Logging verbosity level."
 msgstr "日誌輸出詳細等級。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2391
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2346
 msgid "Max retries per hour"
 msgstr "每小時最大重試次數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2032
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1999
 msgid "Maximum concurrent incoming QUIC streams."
 msgstr "QUIC 最大並行傳入串流數量。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1874
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1841
 msgid "Maximum number of days to keep logs."
 msgstr "保留日誌的最大天數。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:343
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:342
 msgid "Metadata"
 msgstr "元資料"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2395
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2350
 msgid "Min retry interval"
 msgstr "最小重試間隔"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2396
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2351
 msgid "Minimum XTCP retry interval."
 msgstr "XTCP 最小重試間隔。"
 
@@ -762,17 +761,17 @@ msgstr "未設定"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:306
 msgid "Monitor FRPCox runtime status and manage proxy or visitor rules."
-msgstr "監控 FRPCox 執行狀態並管理代理或訪問端規則。"
+msgstr "監控快速反向代理用戶端執行狀態並管理代理或訪問端規則。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2261
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2218
 msgid "Multiplexer"
 msgstr "多路複用器"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2175
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2138
 msgid "N/A"
 msgstr "不適用"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1687
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1658
 msgid "NAT hole STUN server"
 msgstr "NAT 打洞 STUN 伺服器"
 
@@ -780,7 +779,7 @@ msgstr "NAT 打洞 STUN 伺服器"
 msgid "Name: %s, Type: %s, Enabled: checked."
 msgstr "代理名稱：%s，代理類型：%s，已啟用：勾選。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1445
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1418
 msgid "Negative port must be between -65535 and -1."
 msgstr "負連接埠必須介於 -65535 到 -1 之間。"
 
@@ -800,65 +799,65 @@ msgstr "未啟動"
 msgid "Not configured"
 msgstr "未設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2130
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2093
 msgid "Not set"
 msgstr "未設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1841
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1810
 msgid "OIDC additional endpoint params"
 msgstr "OIDC 額外端點參數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1829
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1798
 msgid "OIDC audience"
 msgstr "OIDC 受眾"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1821
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1790
 msgid "OIDC client ID"
 msgstr "OIDC 用戶端 ID"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1822
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1791
 msgid "OIDC client identifier."
 msgstr "OIDC 用戶端識別碼。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1825
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1794
 msgid "OIDC client secret"
 msgstr "OIDC 用戶端金鑰"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1826
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1795
 msgid "OIDC client secret."
 msgstr "OIDC 用戶端密鑰。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1855
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1822
 msgid "OIDC insecure skip verify"
 msgstr "OIDC 不安全跳過驗證"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1859
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1826
 msgid "OIDC proxy URL"
 msgstr "OIDC 代理 URL"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1834
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1803
 msgid "OIDC requested scope list."
 msgstr "OIDC 請求的權限範圍清單。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1833
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1802
 msgid "OIDC scope"
 msgstr "OIDC 範圍"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1830
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1799
 msgid "OIDC target audience claim."
 msgstr "OIDC 目標受眾（Audience）聲明。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1837
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1806
 msgid "OIDC token endpoint URL"
 msgstr "OIDC 權杖端點 URL"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1851
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1818
 msgid "OIDC trusted CA file"
 msgstr "OIDC 受信任 CA 檔案"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1654
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1627
 msgid "OS environments passed to FRPCox for config file template, see %s."
-msgstr "傳遞給 FRPCox 設定檔案範本的 OS 環境變數，請參閱 %s。"
+msgstr "傳遞給用戶端設定檔案範本的系統環境變數，請參閱 %s。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:152
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:153
@@ -872,19 +871,19 @@ msgstr "關閉"
 msgid "On"
 msgstr "開啟"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1700
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1671
 msgid "Only start specified proxies or visitors. Empty means start all."
 msgstr "僅啟動指定的代理或訪問者。留空表示啟動全部。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1503
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1476
 msgid "Only the virtual_net plugin is valid for visitors."
 msgstr "訪問者僅支援 virtual_net 外掛。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2216
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2179
 msgid "Only valid for HTTP proxy."
 msgstr "僅對 HTTP 代理有效。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2344
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2299
 msgid "Only visitors from specified users can connect. Use * to allow all users."
 msgstr "僅允許指定使用者的訪問者連線。使用 * 允許所有使用者。"
 
@@ -896,12 +895,12 @@ msgstr "進入 %s，填寫伺服器位址、伺服器連接埠（預設 7000）�
 msgid "Option"
 msgstr "設定項目"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1674
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1645
 msgid "Optional unique identifier for this FRPCox instance."
-msgstr "此 FRPCox 執行個體的可選唯一識別碼。"
+msgstr "此用戶端執行個體的可選唯一識別碼。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:98
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:15
 msgid "Overview"
 msgstr "概覽"
 
@@ -914,39 +913,39 @@ msgstr "概覽 → 新增規則 → 一般設定"
 msgid "PID %d · Auto-respawn: %s"
 msgstr "PID %d · 崩潰自動重啟：%s"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1753
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1724
 msgid "Path of token file."
 msgstr "權杖來源檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2493
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2448
 msgid "Path to the TLS certificate file used by the plugin."
 msgstr "外掛程式使用的 TLS 憑證檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2004
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1971
 msgid "Path to the TLS certificate file."
 msgstr "TLS 憑證檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2514
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2469
 msgid "Path to the TLS private key file used by the plugin."
 msgstr "外掛程式使用的 TLS 私鑰檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2008
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1975
 msgid "Path to the TLS private key file."
 msgstr "TLS 私鑰檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1904
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1871
 msgid "Path to the certificate file used by the HTTPS web server."
 msgstr "HTTPS Web 伺服器使用的憑證檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2452
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2407
 msgid "Path to the local Unix domain socket."
 msgstr "本機 Unix 域通訊端路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1922
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1889
 msgid "Path to the private key file used by the HTTPS web server."
 msgstr "HTTPS Web 伺服器使用的私鑰檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2012
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1979
 msgid "Path to the trusted CA certificate file."
 msgstr "受信任 CA 憑證檔案路徑。"
 
@@ -954,81 +953,81 @@ msgstr "受信任 CA 憑證檔案路徑。"
 msgid "Peer Role"
 msgstr "裝置角色"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2051
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2016
 msgid "Persist runtime proxy and visitor configuration for Web UI or API management."
 msgstr "持久化執行時代理和訪問者設定，用於 Web UI 或 API 管理。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1483
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1456
 msgid "Please use KEY=value format."
 msgstr "請使用 KEY=value 格式。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2128
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2413
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:339
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2091
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2368
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:338
 msgid "Plugin"
 msgstr "外掛"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2546
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2501
 msgid "Plugin HTTP/2"
 msgstr "外掛 HTTP/2"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2492
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2447
 msgid "Plugin certificate path"
 msgstr "外掛憑證路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2507
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2462
 msgid "Plugin certificate path is required for this TLS plugin."
 msgstr "使用此 TLS 外掛程式時必須填寫外掛程式憑證路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2534
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2489
 msgid "Plugin host header rewrite"
 msgstr "外掛 Host 標頭重寫"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2513
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2468
 msgid "Plugin key path"
 msgstr "外掛金鑰路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2528
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2483
 msgid "Plugin key path is required for this TLS plugin."
 msgstr "使用此 TLS 外掛程式時必須填寫外掛程式私鑰路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2470
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2425
 msgid "Plugin local address"
 msgstr "外掛本地位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2486
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2441
 msgid "Plugin local address is required for this bridge plugin."
 msgstr "使用此橋接外掛程式時必須填寫外掛程式本機位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2555
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2510
 msgid "Plugin request headers"
 msgstr "外掛請求標頭"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2414
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2369
 msgid "Plugin type."
 msgstr "外掛類型。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1425
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1398
 msgid "Port must be a number between 0 and 65535."
 msgstr "連接埠必須是 0 到 65535 之間的數字。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1429
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1402
 msgid "Port must be between 0 and 65535."
 msgstr "連接埠必須介於 0 到 65535 之間。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1449
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1422
 msgid "Port must be negative or a number between 1 and 65535."
 msgstr "連接埠必須為負數，或為 1 到 65535 之間的數字。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1453
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1426
 msgid "Port must be negative or between 1 and 65535."
 msgstr "連接埠必須為負數，或介於 1 到 65535 之間。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1681
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1652
 msgid "Port of the remote server. Default is 7000."
 msgstr "遠端伺服器連接埠。預設值為 7000。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1685
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1656
 msgid "Prefix for proxy names. If set, proxy names become {user}.{proxy}."
 msgstr "代理名稱字首。如果設定，代理名稱將變為 {user}.{proxy}。"
 
@@ -1040,27 +1039,27 @@ msgstr "代理與訪問端"
 msgid "Proxies: %d · Visitors: %d · Disabled: %d"
 msgstr "代理：%d · 訪問端：%d · 已停用：%d"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:325
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:324
 msgid "Proxy / Visitor Rules"
 msgstr "代理 / 訪問端規則"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1957
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1924
 msgid "Proxy URL"
 msgstr "代理 URL"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1860
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1827
 msgid "Proxy URL for OIDC token endpoint."
 msgstr "OIDC 權杖端點的代理 URL。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1958
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1925
 msgid "Proxy URL used to connect to the remote server. Supports http, socks5 and ntlm."
 msgstr "用於連線遠端伺服器的代理 URL。支援 http、socks5 和 ntlm。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2583
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2536
 msgid "Proxy metadatas"
 msgstr "代理元資料"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2134
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2097
 msgid "Proxy name"
 msgstr "代理名稱"
 
@@ -1068,7 +1067,7 @@ msgstr "代理名稱"
 msgid "Proxy name / Proxy type"
 msgstr "代理名稱 / 代理類型"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1684
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1655
 msgid "Proxy name prefix"
 msgstr "代理名稱字首"
 
@@ -1080,35 +1079,35 @@ msgstr "代理名稱：%s，代理類型：%s，本機 IP：%s，本機連接埠
 msgid "Proxy name: %s, Type: %s."
 msgstr "代理名稱：%s，代理類型：%s。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2200
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2163
 msgid "Proxy protocol version"
 msgstr "代理協議版本"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2137
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2100
 msgid "Proxy type"
 msgstr "代理類型"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2138
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2101
 msgid "Proxy type."
 msgstr "代理類型。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2023
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1990
 msgid "QUIC keepalive period"
 msgstr "QUIC 保活週期"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2024
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1991
 msgid "QUIC keepalive period in seconds."
 msgstr "QUIC 保活週期（秒）。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2027
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1994
 msgid "QUIC max idle timeout"
 msgstr "QUIC 最大空閒逾時"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2031
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1998
 msgid "QUIC max incoming streams"
 msgstr "QUIC 最大傳入流數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2028
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1995
 msgid "QUIC maximum idle timeout in seconds."
 msgstr "QUIC 最大閒置逾時時間（秒）。"
 
@@ -1125,27 +1124,27 @@ msgstr "建議設定與說明"
 msgid "Remote Client (Visitor)"
 msgstr "隨身或異地裝置（訪問端 / Visitor）"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2165
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2128
 msgid "Remote port"
 msgstr "遠端連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2166
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2129
 msgid "Remote port listened on the server. If 0, the server assigns a random port."
 msgstr "伺服器端監聽的遠端連接埠。若為 0，伺服器端會分配隨機連接埠。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2297
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2254
 msgid "Remove proxy from the server after continuous failures."
 msgstr "連續失敗後從伺服器端移除此代理。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2227
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2188
 msgid "Request headers"
 msgstr "請求標頭"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1642
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1615
 msgid "Respawn when crashed"
 msgstr "崩潰時重生"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2236
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2195
 msgid "Response headers"
 msgstr "回應標頭"
 
@@ -1155,21 +1154,21 @@ msgstr "重新啟動"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:245
 msgid "Restarting FRPCox..."
-msgstr "正在重新啟動 FRPCox..."
+msgstr "正在重新啟動快速反向代理用戶端..."
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:119
 msgid "Restarting..."
 msgstr "重新啟動中..."
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2535
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2490
 msgid "Rewrite Host header before forwarding to the local upstream service."
 msgstr "轉發至本機上游服務前重寫的 Host 標頭。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2225
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2186
 msgid "Rewrite Host header."
 msgstr "重寫 Host 頭。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2335
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2290
 msgid "Role"
 msgstr "角色"
 
@@ -1181,11 +1180,11 @@ msgstr "角色：%s，密鑰：%s，允許使用者：%s。"
 msgid "Role: %s, Secret key: %s, Server name: %s, Bind address: %s, Bind port: %s."
 msgstr "角色：%s，密鑰：%s，伺服器名稱：%s，繫結位址：%s，繫結連接埠：%s。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2257
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2214
 msgid "Route HTTP or TCPMUX requests by HTTP basic auth user."
 msgstr "按 HTTP 基本驗證使用者路由 HTTP 或 TCPMUX 請求。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2256
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2213
 msgid "Route by HTTP user"
 msgstr "按 HTTP 使用者路由"
 
@@ -1193,37 +1192,37 @@ msgstr "按 HTTP 使用者路由"
 msgid "Rules"
 msgstr "規則"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1640
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1613
 msgid "Run daemon as group"
 msgstr "以此群組身分執行常駐程式"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1639
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1612
 msgid "Run daemon as user"
 msgstr "以此使用者身分執行常駐程式"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2652
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2661
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2601
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2610
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:64
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:149
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:150
 msgid "Running"
 msgstr "執行中"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2447
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2402
 msgid "SOCKS5 password"
 msgstr "SOCKS5 密碼"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2443
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2398
 msgid "SOCKS5 user"
 msgstr "SOCKS5 使用者"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:196
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:206
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:340
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:339
 msgid "STCP / XTCP / SUDP"
 msgstr "STCP / XTCP / SUDP"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1688
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1659
 msgid "STUN server used for NAT traversal."
 msgstr "用於 NAT 穿透的 STUN 伺服器。"
 
@@ -1231,11 +1230,11 @@ msgstr "用於 NAT 穿透的 STUN 伺服器。"
 msgid "Save & Apply to Generate TOML"
 msgstr "儲存並套用產生設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2339
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2294
 msgid "Secret key"
 msgstr "金鑰"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2340
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2295
 msgid "Secret key used by STCP/XTCP/SUDP proxies and visitors."
 msgstr "STCP/XTCP/SUDP 代理和訪問者使用的金鑰。"
 
@@ -1251,7 +1250,7 @@ msgstr "選擇 %s，並填入與伺服器端完全一致的共用權杖。"
 msgid "Server Endpoint"
 msgstr "伺服器端節點"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1676
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1647
 msgid "Server address"
 msgstr "伺服器位址"
 
@@ -1261,37 +1260,37 @@ msgstr "伺服器位址 / 伺服器連接埠"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:44
 msgid "Server address is not configured yet. Configure it under FRPCox Settings and click Save & Apply."
-msgstr "尚未設定伺服器位址。請在「FRPCox 設定」中填寫並點擊「儲存並套用」。"
+msgstr "尚未設定伺服器位址。請在「用戶端設定」中填寫並點擊「儲存並套用」。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:159
 msgid "Server address required"
 msgstr "需要設定伺服器位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2351
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2306
 msgid "Server name"
 msgstr "伺服器名稱"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2359
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2314
 msgid "Server name is required for visitors."
 msgstr "訪問者必須填寫伺服器名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2016
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1983
 msgid "Server name used for TLS verification."
 msgstr "用於 TLS 驗證的伺服器名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1680
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1651
 msgid "Server port"
 msgstr "伺服器連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2352
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2307
 msgid "Server proxy name to visit."
 msgstr "要訪問的伺服器代理名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2347
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2302
 msgid "Server user"
 msgstr "伺服器使用者"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2348
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2303
 msgid "Server user for visitor."
 msgstr "訪問者對應的伺服器使用者。"
 
@@ -1303,11 +1302,11 @@ msgstr "執行狀態"
 msgid "Service action failed: %s"
 msgstr "服務操作失敗：%s"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2228
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2189
 msgid "Set request headers. Use Header=Value."
 msgstr "設定請求標頭。使用 Header=Value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2237
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2196
 msgid "Set response headers. Use Header=Value."
 msgstr "設定回應標頭。使用 Header=Value。"
 
@@ -1315,11 +1314,11 @@ msgstr "設定回應標頭。使用 Header=Value。"
 msgid "Set your server domain or IP, e.g. %s and port %s."
 msgstr "填寫公網伺服器網域或 IP，例如 %s，連接埠填 %s。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2272
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2229
 msgid "Shared secret key for the load balancer group."
 msgstr "負載平衡群組的共用密鑰。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1856
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1823
 msgid "Skip TLS verification for OIDC endpoint. Not recommended for production."
 msgstr "跳過 OIDC 端點的 TLS 驗證。不建議在生產環境使用。"
 
@@ -1327,13 +1326,13 @@ msgstr "跳過 OIDC 端點的 TLS 驗證。不建議在生產環境使用。"
 msgid "Start Service"
 msgstr "啟動服務"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1699
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1670
 msgid "Start proxies / visitors"
 msgstr "啟動代理 / 訪問者"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:242
 msgid "Starting FRPCox..."
-msgstr "正在啟動 FRPCox..."
+msgstr "正在啟動快速反向代理用戶端..."
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:112
 msgid "Starting..."
@@ -1344,11 +1343,11 @@ msgstr "啟動中..."
 msgid "Startup Settings"
 msgstr "啟動設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2462
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2417
 msgid "Static file local path"
 msgstr "靜態檔案本地路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2466
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2421
 msgid "Static file strip prefix"
 msgstr "靜態檔案剝離字首"
 
@@ -1368,8 +1367,8 @@ msgstr "第 3 步"
 msgid "Stop Service"
 msgstr "停止服務"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2652
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2661
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2601
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2610
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:64
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:142
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:143
@@ -1378,21 +1377,21 @@ msgstr "已停止"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:244
 msgid "Stopping FRPCox..."
-msgstr "正在停止 FRPCox..."
+msgstr "正在停止快速反向代理用戶端..."
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:114
 msgid "Stopping..."
 msgstr "停止中..."
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2050
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2015
 msgid "Store file path"
 msgstr "儲存檔案路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2210
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2173
 msgid "Subdomain"
 msgstr "子網域"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2211
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2174
 msgid "Subdomain prefix under the server subdomainHost."
 msgstr "伺服器端 subdomainHost 下的子網域前綴。"
 
@@ -1400,23 +1399,23 @@ msgstr "伺服器端 subdomainHost 下的子網域前綴。"
 msgid "Switch to %s and click Add new proxy or visitor to expose local services or connect to remote STCP/XTCP peers."
 msgstr "切換至 %s，點擊「新增新的代理或訪問者...」即可暴露本機服務或連線遠端 STCP/XTCP 節點。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1954
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1921
 msgid "TCP keepalive interval in seconds. Negative value disables keepalive."
 msgstr "TCP 保活間隔，單位為秒。負值表示停用保活。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2262
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2219
 msgid "TCP multiplexer."
 msgstr "TCP 多路複用器。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1965
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1932
 msgid "TCP mux"
 msgstr "TCP 多路複用器"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1969
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1936
 msgid "TCP mux keepalive interval"
 msgstr "TCP mux 保活間隔"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1999
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1966
 msgid "TLS"
 msgstr "TLS"
 
@@ -1424,29 +1423,29 @@ msgstr "TLS"
 msgid "TLS / QUIC"
 msgstr "TLS / QUIC"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1903
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2003
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1870
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1970
 msgid "TLS certificate path"
 msgstr "TLS 憑證路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1915
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1882
 msgid "TLS certificate path is required when web HTTPS is enabled."
 msgstr "啟用 Web HTTPS 時必須填寫 TLS 憑證路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1921
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2007
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1888
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1974
 msgid "TLS private key path"
 msgstr "TLS 私鑰路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1933
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1900
 msgid "TLS private key path is required when web HTTPS is enabled."
 msgstr "啟用 Web HTTPS 時必須填寫 TLS 私鑰路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2015
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1982
 msgid "TLS server name"
 msgstr "TLS 伺服器名稱"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2011
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1978
 msgid "TLS trusted CA path"
 msgstr "TLS 受信任 CA 路徑"
 
@@ -1454,52 +1453,52 @@ msgstr "TLS 受信任 CA 路徑"
 msgid "Tab & Options"
 msgstr "所屬頁籤"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1950
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1917
 msgid "Timeout in seconds for connecting to the remote server."
 msgstr "連線遠端伺服器的逾時時間，單位為秒。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1717
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1688
 msgid "Token"
 msgstr "權杖"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1726
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1746
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1697
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1717
 msgid "Token and token source are mutually exclusive."
 msgstr "權杖和權杖來源互斥。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1775
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1746
 msgid "Token source command"
 msgstr "權杖來源命令"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1798
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1769
 msgid "Token source command arguments"
 msgstr "權杖來源命令參數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1792
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1763
 msgid "Token source command is required when token source type is exec."
 msgstr "權杖來源類型為 exec 時必須填寫權杖來源命令。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1808
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1779
 msgid "Token source environment"
 msgstr "權杖來源環境變數"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1752
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1723
 msgid "Token source file"
 msgstr "權杖來源檔案"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1769
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1740
 msgid "Token source file path is required when token source type is file."
 msgstr "權杖來源類型為檔案時必須填寫權杖來源檔案路徑。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1736
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1707
 msgid "Token source type"
 msgstr "權杖來源類型"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1718
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1689
 msgid "Token used for authentication."
 msgstr "用於驗證的權杖。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:337
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:336
 msgid "Transport"
 msgstr "傳輸"
 
@@ -1507,39 +1506,39 @@ msgstr "傳輸"
 msgid "Transport Settings"
 msgstr "傳輸設定"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1973
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1940
 msgid "Transport protocol"
 msgstr "傳輸協議"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1974
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1941
 msgid "Transport protocol used to connect to the remote server."
 msgstr "用於連線遠端伺服器的傳輸協定。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1703
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1674
 msgid "UDP packet size"
 msgstr "UDP 封包大小"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1704
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1675
 msgid "UDP packet size in bytes. Should match the remote server. Default is 1500."
 msgstr "UDP 資料封包大小，單位為位元組。應與遠端伺服器匹配。預設值為 1500。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1838
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1807
 msgid "URL of the OIDC token endpoint."
 msgstr "OIDC 權杖端點的 URL。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2467
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2422
 msgid "URL path prefix stripped before serving local static files."
 msgstr "提供本機靜態檔案服務前剝離的 URL 路徑前綴。"
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:67
 msgid "Understand how FRPCox options map to generated TOML configuration and follow two typical deployment examples."
-msgstr "瞭解 FRPCox 設定項目如何對應為底層 TOML 設定，並參考兩個典型情境快速完成部署。"
+msgstr "瞭解快速反向代理設定項目如何對應為底層 TOML 設定，並參考兩個典型情境快速完成部署。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2451
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2406
 msgid "Unix domain socket path"
 msgstr "Unix 網域 socket 路徑"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2643
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2592
 msgid "Unknown error"
 msgstr "未知錯誤"
 
@@ -1547,31 +1546,31 @@ msgstr "未知錯誤"
 msgid "Usage: once both clients connect to the server, open http://127.0.0.1:9000 on the remote device to securely reach 192.168.1.10:5000."
 msgstr "使用方式：兩端均連上伺服器端後，在異地裝置瀏覽器開啟 http://127.0.0.1:9000 即可經加密通道直達家中的 192.168.1.10:5000。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2556
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2511
 msgid "Use Header=Value."
 msgstr "使用 Header=Value。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2201
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2164
 msgid "Use proxy protocol to transfer connection info to local service."
 msgstr "使用 proxy protocol 向本機服務傳遞連線資訊。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2047
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2012
 msgid "Virtual network address in CIDR notation. Requires VirtualNet feature gate."
 msgstr "CIDR 格式的虛擬網路位址，需要啟用 VirtualNet 功能開關。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2046
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2011
 msgid "VirtualNet address"
 msgstr "VirtualNet 位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2570
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2523
 msgid "VirtualNet destination IP"
 msgstr "VirtualNet 目標 IP"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1517
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1490
 msgid "VirtualNet destination IP is required for virtual_net visitors."
 msgstr "virtual_net 訪問者必須填寫 VirtualNet 目標 IP。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2123
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2086
 msgid "Visitor"
 msgstr "訪問端"
 
@@ -1583,54 +1582,54 @@ msgstr "等待設定"
 msgid "Web Server"
 msgstr "Web 伺服器"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1883
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1850
 msgid "Web server address"
 msgstr "Web 伺服器位址"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1940
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1907
 msgid "Web server assets directory."
 msgstr "Web 伺服器資源目錄。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1884
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1851
 msgid "Web server bind address."
 msgstr "Web 伺服器繫結位址。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1895
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1862
 msgid "Web server password"
 msgstr "Web 伺服器密碼"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1896
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1863
 msgid "Web server password."
 msgstr "Web 伺服器密碼。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1887
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1854
 msgid "Web server port"
 msgstr "Web 伺服器連接埠"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1888
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1855
 msgid "Web server port. Leave empty or set to 0 to disable the web server."
 msgstr "Web 伺服器連接埠。留空或設為 0 表示停用 Web 伺服器。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1891
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1858
 msgid "Web server user"
 msgstr "Web 伺服器使用者"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1892
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1859
 msgid "Web server username."
 msgstr "Web 伺服器使用者名稱。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2189
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2152
 msgid "Where to limit bandwidth."
 msgstr "頻寬限制位置。"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1977
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1944
 msgid "Wire protocol"
 msgstr "線路協議"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2383
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2338
 msgid "XTCP protocol"
 msgstr "XTCP 協議"
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2384
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2339
 msgid "XTCP visitor tunnel protocol."
 msgstr "XTCP 訪問者隧道協議。"

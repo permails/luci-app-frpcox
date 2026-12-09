@@ -23,7 +23,7 @@ msgstr ""
 msgid "Add Proxy or Visitor Rules"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:330
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:329
 msgid "Add new proxy or visitor..."
 msgstr ""
 
@@ -31,35 +31,35 @@ msgstr ""
 msgid "Add proxy or visitor rules below"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1842
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1811
 msgid "Additional OIDC token endpoint params. Use key=value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1732
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1703
 msgid "Additional auth scopes"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2055
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2020
 msgid "Additional client metadata. Use key=value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1708
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1679
 msgid "Additional config files included by FRPCox."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1664
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1635
 msgid "Additional configs"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2584
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2537
 msgid "Additional proxy metadata. Use key=value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1733
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1704
 msgid "Additional scopes to include authentication information."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1677
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1648
 msgid "Address of the remote server."
 msgstr ""
 
@@ -67,15 +67,15 @@ msgstr ""
 msgid "Advanced"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2343
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2298
 msgid "Allow users"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2593
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2544
 msgid "Annotations"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2594
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2545
 msgid "Annotations displayed on the server dashboard. Use key=value."
 msgstr ""
 
@@ -83,7 +83,7 @@ msgstr ""
 msgid "Apply"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1939
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1906
 msgid "Assets dir"
 msgstr ""
 
@@ -91,7 +91,7 @@ msgstr ""
 msgid "Authentication"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1713
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1684
 msgid "Authentication method"
 msgstr ""
 
@@ -99,19 +99,19 @@ msgstr ""
 msgid "Authentication method / Token"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1714
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1685
 msgid "Authentication method."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2448
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2403
 msgid "Authentication password for the SOCKS5 plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2444
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2399
 msgid "Authentication username for the SOCKS5 plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2178
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2141
 msgid "Auto"
 msgstr ""
 
@@ -123,35 +123,35 @@ msgstr ""
 msgid "Backend tip: when a Plugin (such as https2http, socks5, or static_file) is selected on a rule, local_ip and local_port are ignored by the init service. Fill the local target inside the Plugin tab instead."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2184
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2147
 msgid "Bandwidth limit"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2188
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2151
 msgid "Bandwidth limit mode"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2185
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2148
 msgid "Bandwidth limit, for example 1MB."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2440
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2395
 msgid "Basic auth password for the plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2436
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2391
 msgid "Basic auth username for the plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2365
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2320
 msgid "Bind address"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2369
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2324
 msgid "Bind port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2377
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2332
 msgid "Bind port is required for visitors."
 msgstr ""
 
@@ -167,19 +167,19 @@ msgstr ""
 msgid "Clicking Save & Apply converts UCI configuration into runtime TOML configuration (mode 0600) and reloads the procd service automatically."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1673
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1644
 msgid "Client ID"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2054
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2019
 msgid "Client metadata"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1799
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1770
 msgid "Command arguments passed to token source exec."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1776
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1747
 msgid "Command used to obtain the token. The init script adds --allow-unsafe=TokenSourceExec when this source type is used."
 msgstr ""
 
@@ -187,20 +187,20 @@ msgstr ""
 msgid "Common Settings"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2336
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2291
 msgid "Compatibility field for UCI. Server sections are emitted as proxy entries; visitor sections are emitted as visitor entries."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2197
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2160
 msgid "Compress proxy traffic."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2196
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2159
 msgid "Compression"
 msgstr ""
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:60
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:31
 msgid "Configuration Guide"
 msgstr ""
 
@@ -224,7 +224,7 @@ msgstr ""
 msgid "Configured"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1981
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1948
 msgid "Connect server local IP"
 msgstr ""
 
@@ -232,31 +232,31 @@ msgstr ""
 msgid "Connection"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1961
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1928
 msgid "Connection pool count"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1962
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1929
 msgid "Connections established in advance."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1852
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1819
 msgid "Custom CA certificate file for OIDC endpoint."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1696
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1667
 msgid "Custom DNS server used by FRPCox."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2207
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2170
 msgid "Custom domain names bound to this proxy."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2206
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2169
 msgid "Custom domains"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1695
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1666
 msgid "DNS server"
 msgstr ""
 
@@ -268,42 +268,42 @@ msgstr ""
 msgid "Daemon is not running"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1953
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1920
 msgid "Dial server keepalive"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1949
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1916
 msgid "Dial server timeout"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2407
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2362
 msgid "Disable NAT assisted addresses"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2019
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1986
 msgid "Disable custom TLS first byte"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2408
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2363
 msgid "Disable local interface assisted addresses for XTCP NAT traversal."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1877
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1844
 msgid "Disable log color"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1878
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1845
 msgid "Disable log colors when log output is console."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1740
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2202
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2290
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2417
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1711
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2165
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2247
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2372
 msgid "Disabled"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2392
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2347
 msgid "Effective when XTCP keep tunnel open is enabled."
 msgstr ""
 
@@ -311,63 +311,63 @@ msgstr ""
 msgid "Empty"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1944
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1911
 msgid "Enable Go pprof handlers in web server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2547
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2502
 msgid "Enable HTTP/2 for HTTPS bridge plugins."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1900
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1867
 msgid "Enable HTTPS for the FRPCox web server. Controls whether HTTPS certificate and key options take effect."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1966
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1933
 msgid "Enable TCP stream multiplexing."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2000
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1967
 msgid "Enable TLS when communicating with the remote server (enabled by default)."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2142
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2105
 msgid "Enable or disable this proxy."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1943
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1910
 msgid "Enable pprof"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1899
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1866
 msgid "Enable web HTTPS"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2141
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2104
 msgid "Enabled"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2020
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1987
 msgid "Enabled by default in modern protocol versions."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2193
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2156
 msgid "Encrypt proxy traffic."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2192
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2155
 msgid "Encryption"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1653
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1626
 msgid "Environment variable"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1463
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1436
 msgid "Environment variable must use KEY=value format."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1809
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1780
 msgid "Environment variables passed to token source exec. Use KEY=value."
 msgstr ""
 
@@ -379,30 +379,33 @@ msgstr ""
 msgid "Example 2: Private STCP Access"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1692
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1663
 msgid "Exit FRPCox when the first login fails."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1691
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1662
 msgid "Exit when login fails"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2038
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2005
 msgid "Experimental feature gates. Use key=value, for example VirtualNet=true."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1665
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1636
 msgid "Extra root-level configuration fragments included before generated proxy and visitor sections. Use config includes or per-proxy raw settings for proxy/visitor tables."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:305
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:4
 msgid "FRPCox"
+msgstr ""
+
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:305
+msgid "FRPCox Client"
 msgstr ""
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:85
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/settings.js:28
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:23
 msgid "FRPCox Settings"
 msgstr ""
 
@@ -438,33 +441,33 @@ msgstr ""
 msgid "FRPCox stopped."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2404
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2359
 msgid "Fallback timeout in milliseconds for XTCP."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2403
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2358
 msgid "Fallback timeout ms"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2399
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2354
 msgid "Fallback to"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2400
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2355
 msgid "Fallback visitor name for XTCP."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2037
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2004
 msgid "Feature gates"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2571
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2524
 msgid "For virtual_net visitor plugin."
 msgstr ""
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:191
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:201
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:336
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:335
 msgid "General Settings"
 msgstr ""
 
@@ -484,105 +487,105 @@ msgstr ""
 msgid "Goal: Expose router SSH (127.0.0.1:22) or a LAN service (e.g. NAS 192.168.1.10:8080) through public port 6000 on your remote tunnel server."
 msgstr ""
 
-#: applications/luci-app-frpcox/root/usr/share/rpcd/acl.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/rpcd/acl.d/luci-app-frpcox.json:3
 msgid "Grant access to LuCI app frpcox"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:338
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:337
 msgid "HTTP / Domain"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1493
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1466
 msgid "HTTP header must use Header=Value format."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2324
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2281
 msgid "HTTP health check headers. Use Header=Value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2305
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2262
 msgid "HTTP health check path."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2251
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2208
 msgid "HTTP or TCPMUX basic auth password."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2248
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2205
 msgid "HTTP or TCPMUX basic auth username."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2250
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2439
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2207
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2394
 msgid "HTTP password"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1473
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1446
 msgid "HTTP path must start with /."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2247
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2435
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2204
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2390
 msgid "HTTP user"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:341
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:340
 msgid "Health Check"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2323
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2280
 msgid "Health check headers"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2300
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2257
 msgid "Health check interval"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2301
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2258
 msgid "Health check interval in seconds."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2296
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2253
 msgid "Health check max failed"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2304
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2261
 msgid "Health check path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2317
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2274
 msgid "Health check path is required when health check type is http."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2292
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2249
 msgid "Health check timeout"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2293
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2250
 msgid "Health check timeout in seconds."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2288
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2245
 msgid "Health check type"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2289
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2246
 msgid "Health check type."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1989
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1956
 msgid "Heartbeat interval"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1990
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1957
 msgid "Heartbeat interval in seconds."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1993
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1960
 msgid "Heartbeat timeout"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1994
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1961
 msgid "Heartbeat timeout in seconds."
 msgstr ""
 
@@ -591,55 +594,55 @@ msgstr ""
 msgid "Home Router (Proxy / Server)"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2224
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2185
 msgid "Host header rewrite"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1707
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1678
 msgid "Include config files"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1978
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1945
 msgid "Internal wire protocol. v2 requires server support and must be enabled explicitly."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2388
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2343
 msgid "Keep XTCP tunnel open."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2387
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2342
 msgid "Keep tunnel open"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1970
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1937
 msgid "Keepalive interval for TCP mux."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:342
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:341
 msgid "Load Balancer"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2267
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2224
 msgid "Load balancer group"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2280
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2237
 msgid "Load balancer group is required when group key is set."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2271
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2228
 msgid "Load balancer group key"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2268
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2225
 msgid "Load balancer group name shared by backend proxies."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1737
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1708
 msgid "Load token from an external source. File reads the token from a local file; exec runs a command and requires unsafe exec permission. Mutually exclusive with auth.token."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2145
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2108
 msgid "Local IP"
 msgstr ""
 
@@ -647,7 +650,7 @@ msgstr ""
 msgid "Local IP / Local port / Remote port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1982
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1949
 msgid "Local IP bound when connecting to the remote server. Only valid for tcp, websocket or wss."
 msgstr ""
 
@@ -655,31 +658,31 @@ msgstr ""
 msgid "Local IP: %s, Local port: %s, Remote port: %s."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2471
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2426
 msgid "Local backend address used by bridge plugins. For https2http, https2https and tls2raw, this is the local service address reached after FRPCox terminates external TLS; for http2https/http2http, it is the local upstream address."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2366
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2321
 msgid "Local bind address for visitor."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2370
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2325
 msgid "Local bind port for visitor. Use a negative value to avoid binding."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2463
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2418
 msgid "Local directory exposed by the static_file plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2155
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2118
 msgid "Local port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2146
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2109
 msgid "Local service IP or host."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2156
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2119
 msgid "Local service port."
 msgstr ""
 
@@ -687,7 +690,7 @@ msgstr ""
 msgid "Location"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2215
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2178
 msgid "Locations"
 msgstr ""
 
@@ -695,55 +698,55 @@ msgstr ""
 msgid "Log Settings"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1869
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1836
 msgid "Log level"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1873
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1840
 msgid "Log max days"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1865
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1832
 msgid "Log output"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1866
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1833
 msgid "Log output path or console."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1628
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1601
 msgid "Log stderr"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1617
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1590
 msgid "Log stdout"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1870
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1837
 msgid "Logging verbosity level."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2391
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2346
 msgid "Max retries per hour"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2032
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1999
 msgid "Maximum concurrent incoming QUIC streams."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1874
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1841
 msgid "Maximum number of days to keep logs."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:343
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:342
 msgid "Metadata"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2395
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2350
 msgid "Min retry interval"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2396
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2351
 msgid "Minimum XTCP retry interval."
 msgstr ""
 
@@ -755,15 +758,15 @@ msgstr ""
 msgid "Monitor FRPCox runtime status and manage proxy or visitor rules."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2261
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2218
 msgid "Multiplexer"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2175
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2138
 msgid "N/A"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1687
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1658
 msgid "NAT hole STUN server"
 msgstr ""
 
@@ -771,7 +774,7 @@ msgstr ""
 msgid "Name: %s, Type: %s, Enabled: checked."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1445
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1418
 msgid "Negative port must be between -65535 and -1."
 msgstr ""
 
@@ -791,63 +794,63 @@ msgstr ""
 msgid "Not configured"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2130
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2093
 msgid "Not set"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1841
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1810
 msgid "OIDC additional endpoint params"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1829
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1798
 msgid "OIDC audience"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1821
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1790
 msgid "OIDC client ID"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1822
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1791
 msgid "OIDC client identifier."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1825
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1794
 msgid "OIDC client secret"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1826
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1795
 msgid "OIDC client secret."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1855
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1822
 msgid "OIDC insecure skip verify"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1859
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1826
 msgid "OIDC proxy URL"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1834
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1803
 msgid "OIDC requested scope list."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1833
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1802
 msgid "OIDC scope"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1830
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1799
 msgid "OIDC target audience claim."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1837
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1806
 msgid "OIDC token endpoint URL"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1851
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1818
 msgid "OIDC trusted CA file"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1654
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1627
 msgid "OS environments passed to FRPCox for config file template, see %s."
 msgstr ""
 
@@ -863,19 +866,19 @@ msgstr ""
 msgid "On"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1700
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1671
 msgid "Only start specified proxies or visitors. Empty means start all."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1503
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1476
 msgid "Only the virtual_net plugin is valid for visitors."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2216
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2179
 msgid "Only valid for HTTP proxy."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2344
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2299
 msgid "Only visitors from specified users can connect. Use * to allow all users."
 msgstr ""
 
@@ -887,12 +890,12 @@ msgstr ""
 msgid "Option"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1674
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1645
 msgid "Optional unique identifier for this FRPCox instance."
 msgstr ""
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:98
-#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json
+#: applications/luci-app-frpcox/root/usr/share/luci/menu.d/luci-app-frpcox.json:15
 msgid "Overview"
 msgstr ""
 
@@ -905,39 +908,39 @@ msgstr ""
 msgid "PID %d · Auto-respawn: %s"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1753
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1724
 msgid "Path of token file."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2493
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2448
 msgid "Path to the TLS certificate file used by the plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2004
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1971
 msgid "Path to the TLS certificate file."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2514
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2469
 msgid "Path to the TLS private key file used by the plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2008
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1975
 msgid "Path to the TLS private key file."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1904
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1871
 msgid "Path to the certificate file used by the HTTPS web server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2452
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2407
 msgid "Path to the local Unix domain socket."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1922
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1889
 msgid "Path to the private key file used by the HTTPS web server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2012
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1979
 msgid "Path to the trusted CA certificate file."
 msgstr ""
 
@@ -945,81 +948,81 @@ msgstr ""
 msgid "Peer Role"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2051
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2016
 msgid "Persist runtime proxy and visitor configuration for Web UI or API management."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1483
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1456
 msgid "Please use KEY=value format."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2128
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2413
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:339
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2091
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2368
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:338
 msgid "Plugin"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2546
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2501
 msgid "Plugin HTTP/2"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2492
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2447
 msgid "Plugin certificate path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2507
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2462
 msgid "Plugin certificate path is required for this TLS plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2534
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2489
 msgid "Plugin host header rewrite"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2513
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2468
 msgid "Plugin key path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2528
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2483
 msgid "Plugin key path is required for this TLS plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2470
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2425
 msgid "Plugin local address"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2486
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2441
 msgid "Plugin local address is required for this bridge plugin."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2555
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2510
 msgid "Plugin request headers"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2414
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2369
 msgid "Plugin type."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1425
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1398
 msgid "Port must be a number between 0 and 65535."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1429
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1402
 msgid "Port must be between 0 and 65535."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1449
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1422
 msgid "Port must be negative or a number between 1 and 65535."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1453
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1426
 msgid "Port must be negative or between 1 and 65535."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1681
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1652
 msgid "Port of the remote server. Default is 7000."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1685
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1656
 msgid "Prefix for proxy names. If set, proxy names become {user}.{proxy}."
 msgstr ""
 
@@ -1031,27 +1034,27 @@ msgstr ""
 msgid "Proxies: %d · Visitors: %d · Disabled: %d"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:325
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:324
 msgid "Proxy / Visitor Rules"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1957
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1924
 msgid "Proxy URL"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1860
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1827
 msgid "Proxy URL for OIDC token endpoint."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1958
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1925
 msgid "Proxy URL used to connect to the remote server. Supports http, socks5 and ntlm."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2583
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2536
 msgid "Proxy metadatas"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2134
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2097
 msgid "Proxy name"
 msgstr ""
 
@@ -1059,7 +1062,7 @@ msgstr ""
 msgid "Proxy name / Proxy type"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1684
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1655
 msgid "Proxy name prefix"
 msgstr ""
 
@@ -1071,35 +1074,35 @@ msgstr ""
 msgid "Proxy name: %s, Type: %s."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2200
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2163
 msgid "Proxy protocol version"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2137
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2100
 msgid "Proxy type"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2138
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2101
 msgid "Proxy type."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2023
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1990
 msgid "QUIC keepalive period"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2024
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1991
 msgid "QUIC keepalive period in seconds."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2027
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1994
 msgid "QUIC max idle timeout"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2031
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1998
 msgid "QUIC max incoming streams"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2028
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1995
 msgid "QUIC maximum idle timeout in seconds."
 msgstr ""
 
@@ -1116,27 +1119,27 @@ msgstr ""
 msgid "Remote Client (Visitor)"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2165
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2128
 msgid "Remote port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2166
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2129
 msgid "Remote port listened on the server. If 0, the server assigns a random port."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2297
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2254
 msgid "Remove proxy from the server after continuous failures."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2227
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2188
 msgid "Request headers"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1642
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1615
 msgid "Respawn when crashed"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2236
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2195
 msgid "Response headers"
 msgstr ""
 
@@ -1152,15 +1155,15 @@ msgstr ""
 msgid "Restarting..."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2535
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2490
 msgid "Rewrite Host header before forwarding to the local upstream service."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2225
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2186
 msgid "Rewrite Host header."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2335
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2290
 msgid "Role"
 msgstr ""
 
@@ -1172,11 +1175,11 @@ msgstr ""
 msgid "Role: %s, Secret key: %s, Server name: %s, Bind address: %s, Bind port: %s."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2257
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2214
 msgid "Route HTTP or TCPMUX requests by HTTP basic auth user."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2256
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2213
 msgid "Route by HTTP user"
 msgstr ""
 
@@ -1184,37 +1187,37 @@ msgstr ""
 msgid "Rules"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1640
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1613
 msgid "Run daemon as group"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1639
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1612
 msgid "Run daemon as user"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2652
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2661
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2601
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2610
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:64
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:149
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:150
 msgid "Running"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2447
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2402
 msgid "SOCKS5 password"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2443
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2398
 msgid "SOCKS5 user"
 msgstr ""
 
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:196
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:206
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:340
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:339
 msgid "STCP / XTCP / SUDP"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1688
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1659
 msgid "STUN server used for NAT traversal."
 msgstr ""
 
@@ -1222,11 +1225,11 @@ msgstr ""
 msgid "Save & Apply to Generate TOML"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2339
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2294
 msgid "Secret key"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2340
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2295
 msgid "Secret key used by STCP/XTCP/SUDP proxies and visitors."
 msgstr ""
 
@@ -1242,7 +1245,7 @@ msgstr ""
 msgid "Server Endpoint"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1676
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1647
 msgid "Server address"
 msgstr ""
 
@@ -1258,31 +1261,31 @@ msgstr ""
 msgid "Server address required"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2351
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2306
 msgid "Server name"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2359
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2314
 msgid "Server name is required for visitors."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2016
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1983
 msgid "Server name used for TLS verification."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1680
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1651
 msgid "Server port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2352
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2307
 msgid "Server proxy name to visit."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2347
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2302
 msgid "Server user"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2348
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2303
 msgid "Server user for visitor."
 msgstr ""
 
@@ -1294,11 +1297,11 @@ msgstr ""
 msgid "Service action failed: %s"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2228
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2189
 msgid "Set request headers. Use Header=Value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2237
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2196
 msgid "Set response headers. Use Header=Value."
 msgstr ""
 
@@ -1306,11 +1309,11 @@ msgstr ""
 msgid "Set your server domain or IP, e.g. %s and port %s."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2272
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2229
 msgid "Shared secret key for the load balancer group."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1856
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1823
 msgid "Skip TLS verification for OIDC endpoint. Not recommended for production."
 msgstr ""
 
@@ -1318,7 +1321,7 @@ msgstr ""
 msgid "Start Service"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1699
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1670
 msgid "Start proxies / visitors"
 msgstr ""
 
@@ -1335,11 +1338,11 @@ msgstr ""
 msgid "Startup Settings"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2462
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2417
 msgid "Static file local path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2466
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2421
 msgid "Static file strip prefix"
 msgstr ""
 
@@ -1359,8 +1362,8 @@ msgstr ""
 msgid "Stop Service"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2652
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2661
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2601
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2610
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/guide.js:64
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:142
 #: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:143
@@ -1375,15 +1378,15 @@ msgstr ""
 msgid "Stopping..."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2050
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2015
 msgid "Store file path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2210
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2173
 msgid "Subdomain"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2211
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2174
 msgid "Subdomain prefix under the server subdomainHost."
 msgstr ""
 
@@ -1391,23 +1394,23 @@ msgstr ""
 msgid "Switch to %s and click Add new proxy or visitor to expose local services or connect to remote STCP/XTCP peers."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1954
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1921
 msgid "TCP keepalive interval in seconds. Negative value disables keepalive."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2262
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2219
 msgid "TCP multiplexer."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1965
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1932
 msgid "TCP mux"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1969
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1936
 msgid "TCP mux keepalive interval"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1999
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1966
 msgid "TLS"
 msgstr ""
 
@@ -1415,29 +1418,29 @@ msgstr ""
 msgid "TLS / QUIC"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1903
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2003
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1870
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1970
 msgid "TLS certificate path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1915
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1882
 msgid "TLS certificate path is required when web HTTPS is enabled."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1921
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2007
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1888
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1974
 msgid "TLS private key path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1933
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1900
 msgid "TLS private key path is required when web HTTPS is enabled."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2015
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1982
 msgid "TLS server name"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2011
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1978
 msgid "TLS trusted CA path"
 msgstr ""
 
@@ -1445,52 +1448,52 @@ msgstr ""
 msgid "Tab & Options"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1950
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1917
 msgid "Timeout in seconds for connecting to the remote server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1717
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1688
 msgid "Token"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1726
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1746
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1697
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1717
 msgid "Token and token source are mutually exclusive."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1775
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1746
 msgid "Token source command"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1798
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1769
 msgid "Token source command arguments"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1792
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1763
 msgid "Token source command is required when token source type is exec."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1808
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1779
 msgid "Token source environment"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1752
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1723
 msgid "Token source file"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1769
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1740
 msgid "Token source file path is required when token source type is file."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1736
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1707
 msgid "Token source type"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1718
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1689
 msgid "Token used for authentication."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:337
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/overview.js:336
 msgid "Transport"
 msgstr ""
 
@@ -1498,27 +1501,27 @@ msgstr ""
 msgid "Transport Settings"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1973
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1940
 msgid "Transport protocol"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1974
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1941
 msgid "Transport protocol used to connect to the remote server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1703
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1674
 msgid "UDP packet size"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1704
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1675
 msgid "UDP packet size in bytes. Should match the remote server. Default is 1500."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1838
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1807
 msgid "URL of the OIDC token endpoint."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2467
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2422
 msgid "URL path prefix stripped before serving local static files."
 msgstr ""
 
@@ -1526,11 +1529,11 @@ msgstr ""
 msgid "Understand how FRPCox options map to generated TOML configuration and follow two typical deployment examples."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2451
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2406
 msgid "Unix domain socket path"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2643
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2592
 msgid "Unknown error"
 msgstr ""
 
@@ -1538,31 +1541,31 @@ msgstr ""
 msgid "Usage: once both clients connect to the server, open http://127.0.0.1:9000 on the remote device to securely reach 192.168.1.10:5000."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2556
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2511
 msgid "Use Header=Value."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2201
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2164
 msgid "Use proxy protocol to transfer connection info to local service."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2047
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2012
 msgid "Virtual network address in CIDR notation. Requires VirtualNet feature gate."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2046
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2011
 msgid "VirtualNet address"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2570
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2523
 msgid "VirtualNet destination IP"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1517
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1490
 msgid "VirtualNet destination IP is required for virtual_net visitors."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2123
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2086
 msgid "Visitor"
 msgstr ""
 
@@ -1574,54 +1577,54 @@ msgstr ""
 msgid "Web Server"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1883
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1850
 msgid "Web server address"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1940
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1907
 msgid "Web server assets directory."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1884
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1851
 msgid "Web server bind address."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1895
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1862
 msgid "Web server password"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1896
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1863
 msgid "Web server password."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1887
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1854
 msgid "Web server port"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1888
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1855
 msgid "Web server port. Leave empty or set to 0 to disable the web server."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1891
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1858
 msgid "Web server user"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1892
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1859
 msgid "Web server username."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2189
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2152
 msgid "Where to limit bandwidth."
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1977
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:1944
 msgid "Wire protocol"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2383
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2338
 msgid "XTCP protocol"
 msgstr ""
 
-#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2384
+#: applications/luci-app-frpcox/htdocs/luci-static/resources/view/frpcox/common.js:2339
 msgid "XTCP visitor tunnel protocol."
 msgstr ""
